@@ -1,96 +1,47 @@
 
 
 <!DOCTYPE html>
-<html class="writer-html5" lang="en" >
+<html class="writer-html5" lang="en" data-content_root="../">
 <head>
-  <meta charset="utf-8" />
-  
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  
-  <title>quantaq.endpoints.logs.Logs.list &mdash; py-quantaq 1.3.0 documentation</title>
-  
+  <title>quantaq.endpoints.logs.Logs.list &mdash; py-quantaq 1.4.0 documentation</title>
+      <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="../_static/css/theme.css?v=9edc463e" />
 
   
-  <link rel="stylesheet" href="../_static/css/theme.css" type="text/css" />
-  <link rel="stylesheet" href="../_static/pygments.css" type="text/css" />
-  <link rel="stylesheet" href="../_static/pygments.css" type="text/css" />
-  <link rel="stylesheet" href="../_static/css/theme.css" type="text/css" />
-
-  
-  
-
-  
-  
-
-  
-
-  
-  <!--[if lt IE 9]>
-    <script src="../_static/js/html5shiv.min.js"></script>
-  <![endif]-->
-  
-    
-      <script type="text/javascript" id="documentation_options" data-url_root="../" src="../_static/documentation_options.js"></script>
-        <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js"></script>
-        <script src="../_static/jquery.js"></script>
-        <script src="../_static/underscore.js"></script>
-        <script src="../_static/doctools.js"></script>
-    
-    <script type="text/javascript" src="../_static/js/theme.js"></script>
-
-    
+      <script src="../_static/jquery.js?v=5d32c60e"></script>
+      <script src="../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="../_static/documentation_options.js?v=9172181d"></script>
+      <script src="../_static/doctools.js?v=9bcbadda"></script>
+      <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../_static/js/theme.js"></script>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
     <link rel="next" title="quantaq.endpoints.logs.Logs.get" href="quantaq.endpoints.logs.Logs.get.html" />
-    <link rel="prev" title="quantaq.endpoints.data.Data.get" href="quantaq.endpoints.data.Data.get.html" /> 
+    <link rel="prev" title="quantaq.endpoints.solar.Solar.list" href="quantaq.endpoints.solar.Solar.list.html" /> 
 </head>
 
-<body class="wy-body-for-nav">
-
-   
+<body class="wy-body-for-nav"> 
   <div class="wy-grid-for-nav">
-    
     <nav data-toggle="wy-nav-shift" class="wy-nav-side">
       <div class="wy-side-scroll">
         <div class="wy-side-nav-search" >
-          
 
           
-            <a href="../index.html" class="icon icon-home"> py-quantaq
           
-
-          
+          <a href="../index.html" class="icon icon-home">
+            py-quantaq
           </a>
-
-          
-            
-            
-              <div class="version">
-                1.3.0
-              </div>
-            
-          
-
-          
 <div role="search">
   <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
-    <input type="text" name="q" placeholder="Search docs" />
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
     <input type="hidden" name="check_keywords" value="yes" />
     <input type="hidden" name="area" value="default" />
   </form>
 </div>
-
-          
-        </div>
-
-        
-        <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="main navigation">
-          
-            
-            
-              
-            
-            
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
               <p class="caption" role="heading"><span class="caption-text">Contents:</span></p>
 <ul class="current">
 <li class="toctree-l1"><a class="reference internal" href="../index.html">Home</a></li>
@@ -113,7 +64,11 @@
 <li class="toctree-l3"><a class="reference internal" href="quantaq.endpoints.data.Data.list.html">quantaq.endpoints.data.Data.list</a></li>
 <li class="toctree-l3"><a class="reference internal" href="quantaq.endpoints.data.Data.bydate.html">quantaq.endpoints.data.Data.bydate</a></li>
 <li class="toctree-l3"><a class="reference internal" href="quantaq.endpoints.data.Data.get.html">quantaq.endpoints.data.Data.get</a></li>
-<li class="toctree-l3 current"><a class="current reference internal" href="#">quantaq.endpoints.logs.Logs.list</a></li>
+<li class="toctree-l3"><a class="reference internal" href="quantaq.endpoints.solar.Solar.list.html">quantaq.endpoints.solar.Solar.list</a></li>
+<li class="toctree-l3 current"><a class="current reference internal" href="#">quantaq.endpoints.logs.Logs.list</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="#quantaq.endpoints.logs.Logs.list"><code class="docutils literal notranslate"><span class="pre">Logs.list()</span></code></a></li>
+</ul>
+</li>
 <li class="toctree-l3"><a class="reference internal" href="quantaq.endpoints.logs.Logs.get.html">quantaq.endpoints.logs.Logs.get</a></li>
 <li class="toctree-l3"><a class="reference internal" href="quantaq.endpoints.logs.Logs.update.html">quantaq.endpoints.logs.Logs.update</a></li>
 <li class="toctree-l3"><a class="reference internal" href="quantaq.endpoints.logs.Logs.drop.html">quantaq.endpoints.logs.Logs.drop</a></li>
@@ -128,81 +83,39 @@
 </li>
 </ul>
 
-            
-          
         </div>
-        
       </div>
     </nav>
 
-    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
-
-      
-      <nav class="wy-nav-top" aria-label="top navigation">
-        
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
           <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
           <a href="../index.html">py-quantaq</a>
-        
       </nav>
 
-
       <div class="wy-nav-content">
-        
         <div class="rst-content">
-        
-          
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<div role="navigation" aria-label="breadcrumbs navigation">
-
+          <div role="navigation" aria-label="Page navigation">
   <ul class="wy-breadcrumbs">
-    
-      <li><a href="../index.html" class="icon icon-home"></a> &raquo;</li>
-        
-          <li><a href="../api.html">API Reference</a> &raquo;</li>
-        
-      <li>quantaq.endpoints.logs.Logs.list</li>
-    
-    
+      <li><a href="../index.html" class="icon icon-home" aria-label="Home"></a></li>
+          <li class="breadcrumb-item"><a href="../api.html">API Reference</a></li>
+      <li class="breadcrumb-item active">quantaq.endpoints.logs.Logs.list</li>
       <li class="wy-breadcrumbs-aside">
-        
-          
             <a href="../_sources/generated/quantaq.endpoints.logs.Logs.list.rst.txt" rel="nofollow"> View page source</a>
-          
-        
       </li>
-    
   </ul>
-
-  
   <hr/>
 </div>
           <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
            <div itemprop="articleBody">
-            
-  <div class="section" id="quantaq-endpoints-logs-logs-list">
-<h1>quantaq.endpoints.logs.Logs.list<a class="headerlink" href="#quantaq-endpoints-logs-logs-list" title="Permalink to this headline">¶</a></h1>
+             
+  <section id="quantaq-endpoints-logs-logs-list">
+<h1>quantaq.endpoints.logs.Logs.list<a class="headerlink" href="#quantaq-endpoints-logs-logs-list" title="Link to this heading"></a></h1>
 <dl class="py method">
 <dt class="sig sig-object py" id="quantaq.endpoints.logs.Logs.list">
-<span class="sig-prename descclassname"><span class="pre">Logs.</span></span><span class="sig-name descname"><span class="pre">list</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kwargs</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">list</span></span></span><a class="headerlink" href="#quantaq.endpoints.logs.Logs.list" title="Permalink to this definition">¶</a></dt>
+<span class="sig-prename descclassname"><span class="pre">Logs.</span></span><span class="sig-name descname"><span class="pre">list</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kwargs</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">list</span></span></span><a class="headerlink" href="#quantaq.endpoints.logs.Logs.list" title="Link to this definition"></a></dt>
 <dd><p>Return a list of logs for device with serial number sn.</p>
 <dl class="field-list simple">
-<dt class="field-odd">Parameters</dt>
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
 <dd class="field-odd"><ul class="simple">
 <li><p><strong>sn</strong> (<em>str</em>) – The device serial number</p></li>
 <li><p><strong>start</strong> (<em>str</em>) – Start date for log retrieval</p></li>
@@ -213,63 +126,46 @@
 <li><p><strong>per_page</strong> (<em>int</em>) – Define the number of results to return per page</p></li>
 </ul>
 </dd>
-<dt class="field-even">Returns</dt>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
 <dd class="field-even"><p>Logs</p>
 </dd>
-<dt class="field-odd">Return type</dt>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
 <dd class="field-odd"><p>list of dict</p>
 </dd>
 </dl>
 </dd></dl>
 
-</div>
+</section>
 
 
            </div>
-           
           </div>
-          <footer>
-    <div class="rst-footer-buttons" role="navigation" aria-label="footer navigation">
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="quantaq.endpoints.solar.Solar.list.html" class="btn btn-neutral float-left" title="quantaq.endpoints.solar.Solar.list" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
         <a href="quantaq.endpoints.logs.Logs.get.html" class="btn btn-neutral float-right" title="quantaq.endpoints.logs.Logs.get" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
-        <a href="quantaq.endpoints.data.Data.get.html" class="btn btn-neutral float-left" title="quantaq.endpoints.data.Data.get" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
     </div>
 
   <hr/>
 
   <div role="contentinfo">
-    <p>
-        &#169; Copyright 2019-2023, QuantAQ, Inc..
-
-    </p>
+    <p>&#169; Copyright 2019-2026, QuantAQ, Inc..</p>
   </div>
-    
-    
-    
-    Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
-    
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
     <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
-    
-    provided by <a href="https://readthedocs.org">Read the Docs</a>. 
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
 
 </footer>
         </div>
       </div>
-
     </section>
-
   </div>
-  
-
-  <script type="text/javascript">
+  <script>
       jQuery(function () {
           SphinxRtdTheme.Navigation.enable(true);
       });
-  </script>
-
-  
-  
-    
-   
+  </script> 
 
 </body>
 </html>
