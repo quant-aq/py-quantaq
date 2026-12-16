@@ -1,6 +1,6 @@
 [![PyPI version](https://badge.fury.io/py/py-quantaq.svg)](https://badge.fury.io/py/py-quantaq)
 ![run and build](https://github.com/quant-aq/py-quantaq/workflows/run%20and%20build/badge.svg)
-[![codecov](https://codecov.io/gh/quant-aq/py-quantaq/branch/master/graph/badge.svg)](https://codecov.io/gh/quant-aq/py-quantaq)
+[![codecov](https://codecov.io/gh/quant-aq/py-quantaq/branch/main/graph/badge.svg)](https://codecov.io/gh/quant-aq/py-quantaq)
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 
 # py-quantaq
