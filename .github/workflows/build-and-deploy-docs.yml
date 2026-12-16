@@ -6,39 +6,37 @@ on: [workflow_dispatch]
   # schedule:
   #   - cron: '0 3 * * *' # run every night at 3AM
 
+permissions:
+    contents: write
+
 jobs:
     build-docs:
         name: Build docs and push to gh-pages
         runs-on: ubuntu-latest
         steps:
             - name: Checkout branch
-              uses: actions/checkout@v2
+              uses: actions/checkout@v4
 
-            - name: Setup python 
-              uses: actions/setup-python@master
+            - name: Setup python
+              uses: actions/setup-python@v5
               with:
-                python-version: 3.11
-            
+                python-version: "3.11"
+
             - name: Install poetry
               uses: snok/install-poetry@v1
               with:
+                version: 1.8.2
                 virtualenvs-create: true
-            
+                installer-parallel: false
+
             - name: Install dependencies
-              run: poetry install
-            
+              run: poetry install --no-interaction
+
             - name: build docs
-              run: |
-                source $(poetry env info --path)/bin/activate
-                cd docs
-                make clean
-                make html
-                cd ..
-            
+              run: poetry run make -C docs clean html
+
             - name: deploy to gh-pages
-              uses: Cecilapp/GitHub-Pages-deploy@v3
-              env:
-                GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+              uses: peaceiris/actions-gh-pages@v4
               with:
-                email: david.hagan@quant-aq.com
-                build_dir: docs/_build/html
+                github_token: ${{ secrets.GITHUB_TOKEN }}
+                publish_dir: docs/_build/html
